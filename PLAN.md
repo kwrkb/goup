@@ -2,7 +2,7 @@
 
 goup のロードマップとタスク進捗を記録する。完了タスクは削除せず `[x]` でマークして履歴として残す。
 
-## 現状の把握 (v0.3.2 リリース済み)
+## 現状の把握 (v0.3.3 リリース済み)
 
 - 2026-07-03: **v0.1.0 リリース済み** ([release](https://github.com/kwrkb/goup/releases/tag/v0.1.0))
   - サブコマンド: `check` / `update` / `rollback` / `help`
@@ -23,6 +23,9 @@ goup のロードマップとタスク進捗を記録する。完了タスクは
 - 2026-11-14: **v0.3.2 リリース済み** ([release](https://github.com/kwrkb/goup/releases/tag/v0.3.2))
   - セキュリティ再ビルドのみ（機能変更なし）。v0.3.1 バイナリ（go1.27.1）に到達可能な stdlib 脆弱性 14 件 → go1.27.4 で再ビルド
   - `go.mod` の `go` directive を 1.26.11 へ。CI に週次スケジュールで公開済みバイナリを `govulncheck -mode=binary` する job を追加。Release に `SHA256SUMS` を添付
+- 2026-12-18: **v0.3.3 リリース済み** ([release](https://github.com/kwrkb/goup/releases/tag/v0.3.3))
+  - セキュリティ再ビルドのみ（機能変更なし）。v0.3.2 バイナリ（go1.27.4）に到達可能な stdlib 脆弱性 6 件（GO-2026-7037/7038/7039/7049/7051/7052）→ go1.27.5 で再ビルド
+  - `go.mod` の `go` directive を 1.26.12 へ
 
 ## v0.2.0: 指定バージョンインストール + list（完了）
 
